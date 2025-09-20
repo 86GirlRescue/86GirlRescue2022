@@ -1,4 +1,4 @@
-var imagePath = "https://page.nmb.baby/images";
+var imagePath = "https://86girlrescue.github.io/images";
 // var imagePath = "https://cdn.jsdelivr.net/gh/86GirlRescue/86GirlRescue.github.io/images";
 
 window.onload = function() {
